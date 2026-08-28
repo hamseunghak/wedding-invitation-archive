@@ -1,22 +1,3 @@
-const musicButton = document.querySelector('.music');
-const audio = document.querySelector('#bgm');
-
-musicButton.addEventListener('click', async () => {
-  if (audio.paused) {
-    try {
-      await audio.play();
-      musicButton.setAttribute('aria-pressed', 'true');
-      musicButton.setAttribute('aria-label', '배경음악 정지');
-    } catch {
-      musicButton.setAttribute('aria-pressed', 'false');
-    }
-  } else {
-    audio.pause();
-    musicButton.setAttribute('aria-pressed', 'false');
-    musicButton.setAttribute('aria-label', '배경음악 재생');
-  }
-});
-
 const lightbox = document.querySelector('.lightbox');
 const lightboxImage = lightbox.querySelector('img');
 const count = lightbox.querySelector('.lightbox__count');
